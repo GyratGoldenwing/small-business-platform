@@ -40,7 +40,8 @@ VERTICAL MODULES
 - `research/competitive-analysis.md` - Market landscape and competitor gaps
 - `research/user-sentiment-research.md` - Real user pain points from forums/discussions
 - `docs/core-features.md` - Full feature specification and MVP definition
-- `design/` - Wireframes and mockups
+- `design/wireframes-owner-app.md` - Owner app screens (dashboard, permits, location, social)
+- `design/wireframes-customer-app.md` - Customer app screens (map, profiles, ordering)
 
 ## Design Principles
 
@@ -73,7 +74,7 @@ TBD - To be defined during technical architecture phase
 - [x] Competitive analysis
 - [x] User sentiment research
 - [x] Core feature definition
-- [ ] Wireframes
+- [x] Wireframes (owner app + customer app)
 - [ ] Technical architecture
 - [ ] Business model
 - [ ] Prototype
